@@ -31,3 +31,33 @@ nav div{
     display: flex;
     gap: 16px;
 }
+.dividido{
+    position: relative;
+    height: 150px;
+    overflow: hidden;
+    background-color: #5066c7;
+}
+.camada{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 5%;
+    box-sizing: border-box;
+    color: #c27d7d;
+}
+.camada-coder{
+    background-image: url(/img/coder.jpg);
+    align-items: flex-end;
+}
+.camada-eu{
+    background-image: url(/img/eu.jpg);
+    clip-path: inset(0 51% 0 0);
+}
