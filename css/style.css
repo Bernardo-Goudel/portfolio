@@ -61,3 +61,38 @@ nav div{
     background-image: url(/img/eu.jpg);
     clip-path: inset(0 51% 0 0);
 }
+.cartoes{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+.cartao{
+    width: 300px;
+    text-decoration: none;
+    color: #333;
+}
+.cartao img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.topico {
+    display: flex;
+    flex-direction:column;
+    gap: 24px;
+    align-items: center;
+    max-width: 800px;
+    margin:32px auto;
+    padding: 0 16px;
+}
+.topico img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+.topico-texto{
+    flex: 1;
+}
+.topico img.foto-baixo {
+    object-position: center bottom;
+}
